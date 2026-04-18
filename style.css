@@ -1,0 +1,278 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8e9ec;
+}
+
+nav{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 50px;
+  background: linear-gradient(to right, #caa6b1, #873e49);;
+  padding: 0 100px ;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.5s;
+  z-index: 120;
+}
+
+ul{
+  margin: 0;
+  padding: 0;
+  display: flex;
+
+}
+
+ul li{
+  list-style: none;
+
+}
+ul li a{
+  color :#fff;
+  padding: 0 20px;
+  font-size: 1.1rem ;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.brand{
+  font-size: 1.8rem;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+/* HERO */
+.hero {
+    background-image: url(wal.jpeg);
+    height: 230px;
+      /*ganti dengan gamabr kamu*/
+      background-size: cover;
+      text-align: center;
+     padding: 280px 180px;
+     color: rgb(89, 20, 40);
+     
+}
+
+.hero button {
+  padding: 10px 20px;
+  border: none;
+  background: white;
+  color: rgb(5, 5, 5);
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* PRODUCTS */
+.products {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.product-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 180px;
+  height: 60px;
+  transition: 0.5s;
+  position: relative;
+  z-index: 100;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card button {
+  background: rgb(115, 19, 35);
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* PROMO */
+.promo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: #dba3a9;
+  padding: 60px;
+  color: #3a2a2a;
+}
+
+.promo-text {
+  max-width: 100%;
+}
+
+.promo-text h2 {
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+.promo-text h3 {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.promo h5{
+  font-size: 15px;
+ 
+}
+.promo-text p {
+  margin-bottom: 40px;
+}
+
+.promo-text button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #470e14;
+  cursor: pointer;
+}
+
+.promo-img img {
+  width: 310px;
+  height: 300px;
+  border-radius: 19px;
+}
+
+
+
+
+/* SECTION */
+.info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 100px;
+  
+
+  padding: 20px;
+  background: linear-gradient(to right, #f3c6cc, #e7aeb5);
+}
+
+/* GAMBAR */
+.info-img img {
+  width: 330px;
+  border-radius: 10px;
+  margin-left: 50px;
+}
+
+/* TEKS */
+.info-text {
+  max-width: 90%;
+  margin-left: 90px;
+}
+
+.info-text h3 {
+  margin-bottom: 1px;
+  
+}
+
+.info-text p {
+  margin-bottom: 5px;
+}
+
+/* Menata Lingkaran Latar Belakang */
+.social-icons a {
+  display: inline-flex; /* Penting untuk menengahkan ikon */
+  align-items: center; /* Menengahkan secara vertikal */
+  justify-content: center; /* Menengahkan secara horizontal */
+  width: 40px; /* Lebar lingkaran */
+  height: 40px; /* Tinggi lingkaran */
+  background-color: #c7949e; /* Warna latar belakang oranye/emas */
+  border-radius: 50%; /* Membuatnya menjadi lingkaran sempurna */
+  color: white !important; /* Warna ikon di dalam lingkaran */
+  text-decoration: none; /* Menghapus garis bawah pada link */
+  transition: transform 0.3s ease, background-color 0.3s ease; /* Animasi hover */
+  font-size: 1.2rem; /* Ukuran ikon */
+}
+
+/* Efek Hover (Saat kursor di atas lingkaran) */
+.social-icons a:hover {
+  transform: scale(1.1); /* Sedikit membesar */
+  background-color: #7aafeb; /* Warna sedikit lebih gelap saat hover */
+  color: white !important; /* Pastikan ikon tetap putih */
+}
+
+
+.footer {
+  background: linear-gradient(to right, #caa6b1, #873e49);
+  color: white;
+  padding: 40px 60px;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-left {
+  width: 30%;
+}
+
+.footer-left h2 {
+  margin-bottom: 10px;
+}
+
+.footer-left p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.footer-center {
+  width: 30%;
+}
+
+.footer-center h3 {
+  margin-bottom: 10px;
+}
+
+.footer-center p {
+  font-size: 14px;
+}
+
+.footer-right {
+  width: 30%;
+}
+
+.footer-right h3 {
+  margin-bottom: 10px;
+}
+
+.social-icons a {
+  display: inline-block;
+  width: 35px;
+  height: 35px;
+  margin-right: 10px;
+  line-height: 35px;
+  text-align: center;
+  background: rgba(255,255,255,0.2);
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 13px;
+  opacity: 0.8;
+}

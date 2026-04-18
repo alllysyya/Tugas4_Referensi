@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Beauty Store</title>
+  <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+<!-- Navbar -->
+ <nav id="navbar">
+  <a href="#" class="brand"> Allysyya Beauty</a>
+  <ul>
+    <li><a href="#Home">Home</a></li>
+    <li><a href="#products">About</a></li>
+    <li><a href="#promo">services</a></li>
+    <li><a href="#footer">contact</a></li>
+  </ul>
+ </nav>
+    
+
+<!-- HERO -->
+<section class="hero" id="Home">
+  <h1 class="display-5 fw-bold">Kecantikan Dimulai dari Dirimu</h1>
+  <p>Rawat kulitmu dengan produk berkualitas yang membantu menjaga kesehatan 
+    dan pancaran alami setiap hari.Premium skincare designed to bring out your most luminous self.</p>
+  <a href="#promo"><button class="btn btn-outline-danger">Lihat Produk</button></a>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <h2>Our Bestsellers</h2>
+
+  <div class="product-list">
+
+    <div class="card">
+      <img src="foto 8.jpeg" width="150px" height="240px">
+      <h4>Radiance Serum</h4>
+      <br>
+      <a href="#"><button class="btn btn-secondary">Add to Cart</button></a>
+    </div>
+
+    <div class="card">
+      <img src="foto 3.jpeg"  width="150px" height="240px">
+      <h4>Hydra Moisturizer</h4>
+      <br>
+      <a href="#"><button class="btn btn-secondary ">Add to Cart</button></a>
+    </div>
+
+  
+    <div class="card">
+      <img src="foto 4.jpeg" width="150px" height="240px">
+      <h4>Glow Toner</h4>
+      <br>
+      <br>
+      <a href="#"><button class="btn btn-secondary ">Add to Cart</button></a>
+    </div>
+  
+
+    <div class="card">
+      <img src="foto 5.jpeg" width="150px" height="240px">
+      <h4>Cleanse Gel</h4>
+      <br><br>
+      <a href="#"><button class="btn btn-secondary ">Add to Cart</button></a>
+    </div>
+  
+  </div>
+</section>
+
+<!-- PROMO SECTION -->
+<section class="promo" id="promo">
+  <div class="promo-text">
+    <h3>Promo Allysyya Beauty</h3>
+    <h4>Diskon sampai 35%</h4>
+    <h5>Rasakan formula segar yang lembut di kulit, untuk tampilan glowing alami setiap hari</h5>
+    <p><i>Temukan rahasia kulit sehat dan bercahaya melalui rangkaian skincare pilihan
+       kami yang diformulasikan dengan bahan berkualitas tinggi. Nikmati kelembutan, 
+       kesegaran, dan kilau alami yang membuatmu tampil lebih percaya diri setiap hari.
+      Dapatkan penawaran spesial hingga 40% dan rasakan pengalaman perawatan kulit yang
+      berbeda—lebih lembut, lebih cerah, dan lebih mempesona. Jangan lewatkan momen terbaik 
+      ini untuk memanjakan dirimu.</i></p>
+   <a href="#"><button class="btn btn-secondary">Belanja Sekarang</button></a>
+  </div>
+
+  <div class="promo-img">
+    <img src="foto 6.jpeg">
+  </div>
+</section>
+
+
+<section class="info">
+
+  <!-- GAMBAR KIRI -->
+  <div class="info-img" >
+    <img src="foto 10.jpeg">
+  </div>
+
+  <!-- TEKS KANAN -->
+  <div class="info-text">
+    <h3>Siap bersinar lebih dari sebelumnya?</h3>
+    <p>Bergabunglah dengan ribuan orang yang telah mengubah rutinitas 
+      perawatan kulit mereka. Nikmati hasil nyata dengan kulit yang lebih sehat, cerah, 
+      dan bercahaya setiap hari.
+    </p>
+
+    <h3>Dipercaya Ribuan Pengguna </h3>
+    <p>Hasil nyata dan kulit bercahaya dari pelanggan kami yang puas.</p>
+    
+  </div>
+
+  
+</section>
+
+<!--FOOTER-->
+
+<footer class="footer" id="footer">
+  <div class="container">
+    
+    <!-- Kiri -->
+    <div class="footer-left">
+      <h2>Allysyya Beauty</h2>
+      <p>
+        Kami menghadirkan rangkaian produk perawatan kulit berkualitas 
+        tinggi yang diformulasikan untuk menjaga kesehatan dan kecantikan kulit Anda. 
+      </p>
+    </div>
+
+    <!-- Tengah -->
+    <div class="footer-center">
+      <h3>HUBUNGI KAMI</h3>
+      <p>hello@allysya.co</p>
+      <p>jl.Sakura Residence Blok A1 No. 5, Yogyakarta</p>
+      <p>0897-7869-5456</p>
+    </div>
+
+    <!-- Kanan -->
+    <div class="footer-right">
+      <h3>FOLLOW US</h3>
+      <div class="social-icons mt-3">
+      <a href="#" class="me-3"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" class="me-3"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2018 Allysyya Beauty. All rights reserved
+  </div>
+</footer>
+
+
+<script src="script.js">
+    function addToCart() {
+  alert("Produk berhasil ditambahkan ke keranjang!");
+}
+
+function scrollToProducts() {
+  document.getElementById("products").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+</script>
+</body>
+</html>
